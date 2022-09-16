@@ -68,15 +68,16 @@ The list of technologies we will use to build the application are as follows:
 | [ ]              | [   ] | [ ] |
 
 ## Functional Requirements
-  - Sign up login page,
-  - directions to the conference room, 
-  - registration to the conference, 
-  - notifications about the conference,
-  - payment gateway.
+  - Sign up and login page,
+  - Home Screen shows up the list of conference events,
+  - Registration for the Conference,
+  - Accommodation availability  for the registered participants,
+  - Directions to the Building where the conference will be held,
+  - Notifications about the conference.
 
 ## Non-functional Requirements
 
-Non-functional requirement for the project are:
+Non-functional requirements for the project are:
 
 | Quality Attribute |
 | ----------------- | 
