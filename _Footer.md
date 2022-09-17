@@ -1,14 +1,24 @@
 # [Conference Scheduler app] Team Structure
 
+| Tables of Content|
+| ------------- |
+| Introduction  |
+| Roles and responsibilities     |
+| Tools and technologies |
+| Project Overview |
+| Functional and non functional requirements |
+| GitHub Instructions |
 
 
 
-**Total Team Size**: [5]
+**Total Team Size**: [7]
 
 | Role               | Name   | Email   |
 | ------------------ | ------ | ------- |
+| Client | [McAtee Brooke] | [bmcatee@nwmissouri.edu] |
+| Product Owner | [Chandra Mouli K] | [chandra@nwmissouri.edu] |
 | Scrum Master / Developer     | [Mallela Aishwarya] | [s546832@nwmissouri.edu] |
-| Product owner      | [Rohith CH] | [s547044@nwmissouri.edu] |
+| Team Lead / Developer     | [Rohith CH] | [s547044@nwmissouri.edu] |
 | UI Developer       | [Guntipally Satwika Reddy] | [s546687@nwmissouri.edu] |
 | UI Developer - Tester | [Sunkireddy, Aakanksha Reddy] | [s546902@nwmissouri.edu] |
 | Developer  | [Abdul Khayyum Shaik] | [s546901@nwmissouri.edu] |
@@ -18,22 +28,26 @@
 ### Product Owner
 
 - [ ] Works with customer to define product backlog in JIRA or related
-- [ ] Acts as a point of contact for the team for any business requirement clarifications
+- [ ] Acts as a point of contact for the team for any Client requirement clarifications
 
 ### Scrum Master
 
 - [ ] Facilitate scrum meetings
+
+### Developer
+
+- [ ] Designing and coding the base application, ensuring the quality of the application, fixing application bugs, maintaining the code, and implementing application updates.
 
 # Engineering Team Introduction
 - [ ] Graduate students from Northwest Missouri State University
 - [ ] Smart minds with problem solving attitude
 ## Work Hours
 
-Team work from [8:00 AM] to [5:00 PM] in [CST].
+Team work from Monday to Friday [8:00 AM] to [5:00 PM] in [CST].
 
 ## Communication
 
-Team using [Microsoft Teams] for communication.
+Team using [Microsoft Teams, Zoom] for communication.
 
 ## Important Meetings
 
@@ -41,7 +55,7 @@ Below is the table of important events with their timing.
 
 | Meeting       | Time                     | Required       |
 | ------------- | ------------------------ | -------------- |
-| [Biweekly Client Meeting ] | [Tuesday 3:00pm to 04:00pm CST] | [Yes] |
+| [Biweekly Client Meeting ] | [Wednesday 3:00pm to 04:00pm CST] | [Yes] |
 
 # [Conference Scheduler app] Tools
 
