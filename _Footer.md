@@ -112,6 +112,7 @@ Developers should follow the following steps :
   - Ask one of the pears for the review
   - Address the required review comments
   - After the review squash-merge the PR
+  - Admin UI functionalities
 
 ###  PR Checklist :
 - code done as per the requirements. It should meet the acceptance criteria.
